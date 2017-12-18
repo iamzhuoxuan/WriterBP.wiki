@@ -1,5 +1,14 @@
 # 写作课 BP 制作资源汇总
 
+## 网络资料
+
+- [遇到火災千萬不要用「濕毛巾」逃生，消防隊員強調這樣反而會「害死自己！」 - YouTube](https://www.youtube.com/watch?v=33L4z-QLBTI) 湿毛巾使用科普 —— 看到火就逃，看到浓烟就避。
+- [破解火场逃生的三个迷思 | 蔡宗翰 | TEDxTaipei - YouTube](https://www.youtube.com/watch?v=a3CbSDzW2N0) `很精彩，可以学习如何讲故事；背后的 keynote 也很值得借鉴`
+    - 三个错误：躲进浴室、往上逃生、弄湿毛巾
+    - 正确：不是火而是浓烟；小火快逃，浓烟关门
+- [發生火災怎麼辦？正確逃生觀念能救命 - YouTube](https://www.youtube.com/watch?v=oqyv3Hf-OYM) 内容和上面相似，更容易用 Keynote 制作
+
+
 ## 书籍
 
 - 《很久很久以前》可学习如何构建**品牌故事**
