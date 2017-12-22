@@ -10,7 +10,7 @@
 - [苍蝇视角的爱情](https://www.vmovier.com/49675?from=channel_like),找到用火的视角描写的感觉
 - [活火山](https://www.vmovier.com/52506?from=search_post),有水，三分钟之后有惊艳的火山喷发，还有星空，具有很好的视觉和音效，第一个场景可以取用的材料很多
 - [水与火](https://www.vmovier.com/23086?from=search_post)可以直观展现人类对水和火的认识，通过一分为二的屏幕进行展现，真好
-
+- [火与人类](https://www.youtube.com/watch?v=Ygpzm0S_rPQ)，可以选取火的视角中远古人类的用火和怕火的内容
 
 ## 书籍
 
