@@ -9,6 +9,7 @@
 - [發生火災怎麼辦？正確逃生觀念能救命 - YouTube](https://www.youtube.com/watch?v=oqyv3Hf-OYM) 内容和上面相似，更容易用 Keynote 制作
 - [苍蝇视角的爱情](https://www.vmovier.com/49675?from=channel_like),找到用火的视角描写的感觉
 - [活火山](https://www.vmovier.com/52506?from=search_post),有水，三分钟之后有惊艳的火山喷发，还有星空，具有很好的视觉和音效，第一个场景可以取用的材料很多
+- [水与火](https://www.vmovier.com/23086?from=search_post)可以直观展现人类对水和火的认识，通过一分为二的屏幕进行展现，真好
 
 
 ## 书籍
