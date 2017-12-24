@@ -21,6 +21,8 @@
 - [三只小猪和饿狼](http://www.vmovier.com/52848?from=channel_new)，拟人的可怕的东西（狼和火）和人（小猪），童话改变，大家如果有好的记忆深刻的童话故事，可以尝试改一下，火想和人类做朋友
 - [一扇窗引发的末日灾难](http://www.vmovier.com/52099?from=channel_new)，有关于火和烟的部分，产品植入和和谐
 - [我养了一条龙](http://www.vmovier.com/51594?from=channel_new)，讲的是天然气，是将一种无形的东西有形化处理
+## 素材网址
+- [sumin](https://pan.baidu.com/s/1c1GIM9y)
 ## 书籍
 
 - 《很久很久以前》可学习如何构建**品牌故事**
