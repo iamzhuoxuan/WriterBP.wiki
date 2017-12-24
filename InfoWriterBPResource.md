@@ -17,6 +17,7 @@
 - [鲁迅·火](http://www.ziyexing.com/luxun/nanqiangbeidiao/luxun_zw_nqbdj_44.htm)，隐喻色彩很浓
 - [鲁迅·死火](http://www.ruiwen.com/wenxue/luxun/67156.html)，拟人的对话可做参考
 - [鲁迅·火的冰](http://www.gujinwenxue.com/dianji/187.html)，描写火的语句很美，同时隐喻很深刻
+- [被抛弃的杯子，广告](http://www.vmovier.com/52822?from=channel_new)，和苍蝇视角的爱情有些类似，用杯子的视角，可以让我们忘记总是用人类能做的一些事情和能力的角度出发，他们不能说话，却有感情
 ## 书籍
 
 - 《很久很久以前》可学习如何构建**品牌故事**
