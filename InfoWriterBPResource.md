@@ -14,6 +14,7 @@
 - [室内着火](https://www.youtube.com/watch?v=9LcBB77w4cI)，貌似是一个人点燃室内之后拍摄救火过程，可以截取一些照片
 - [湖北卫视生活帮](http://www.39yst.com/shb/352601.shtml)，详细的消防知识，大家可以补一下，生活中防范
 - [火是敌人还是朋友](https://www.youtube.com/watch?v=4zDtZjeHPLc)是咱们探讨的一条主线
+- [鲁迅·火](http://www.ziyexing.com/luxun/nanqiangbeidiao/luxun_zw_nqbdj_44.htm)，隐喻色彩很浓
 ## 书籍
 
 - 《很久很久以前》可学习如何构建**品牌故事**
